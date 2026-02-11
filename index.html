@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bus Reservation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>Bus Reservation System</h1>
+
+<div id="busList" class="bus-list"></div>
+
+<div class="booking-form">
+<h2>Book a Bus</h2>
+<form id="bookingForm">
+    <label for="passengerName">Passenger Name:</label>
+    <input type="text" id="passengerName" required>
+
+    <label for="busNo">Bus Number:</label>
+    <input type="number" id="busNo" required>
+
+    <label for="date">Date (dd-mm-yyyy):</label>
+    <input type="text" id="date" placeholder="dd-mm-yyyy" required>
+
+    <button type="submit">Book Now</button>
+</form>
+<p id="message"></p>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
