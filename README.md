@@ -25,3 +25,26 @@ The project simulates bus bookings, manages capacity, and demonstrates database 
 ---
 
 ## 📂 Project Structure
+
+
+BusReservationSystem/
+│
+├── src/                        # Java source code
+│   ├── busResv/                # Package for bus reservation logic
+│   │   ├── Bus.java            # Bus class (bus info)
+│   │   ├── Booking.java        # Booking class (passenger booking + validation)
+│   │   └── BusDemo.java        # Console-based booking demo
+│   │
+│   └── JDBCDemo.java           # JDBC demo for MySQL connectivity
+│
+├── frontend/                   # Frontend files
+│   ├── index.html              # Booking interface
+│   ├── style.css               # Styling for UI
+│   └── script.js               # Booking logic in JavaScript
+│
+├── database/                   # Database scripts
+│   └── bus_reservation.sql     # SQL schema and sample data
+│
+├── README.md                   # Documentation
+└── .gitignore                  # Git ignore file (optional)
+
